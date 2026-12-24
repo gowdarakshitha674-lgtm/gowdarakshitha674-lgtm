@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Hey, I'm Rakshitha K!
 
-<!--
-**gowdarakshitha674-lgtm/gowdarakshitha674-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💙 Computer Science Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+🚀 Passionate about Full-Stack Development, AI, Cybersecurity and Cloud & DevOps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I'm currently working on Full-Stack and DevOps projects.
+- 🌱 I'm currently learning Java, DSA and Cloud technologies.
+- 👯 I'm interested in collaborating on innovative projects and hackathons.
+- 💬 Ask me about Web Development, Python, Java and DevOps.
+- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/rakshitha-k-800265389/)
+- 🌐 Check out my [Portfolio](https://gowdarakshitha674-lgtm.github.io/portfolio/)
+
+✨ **Code. Create. Build What's Next.**
